@@ -52,4 +52,4 @@ Usei o Claude, como um professor, me dando dicas e incentivando a aprender com m
 
 ## Autor
 
-- Frontend Mentor - [@seuusername](https://www.frontendmentor.io/profile/seuusername)
+- Frontend Mentor - [@Katsuhiro22](https://www.frontendmentor.io/profile/Katsuhiro22)
