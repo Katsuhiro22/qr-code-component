@@ -23,8 +23,8 @@ Esta é uma solução para o [desafio de componente de QR code no Frontend Mento
 
 ### Links
 
-- URL da solução: [Adicione a URL da solução aqui](https://your-solution-url.com)
-- URL do site ao vivo: [Adicione a URL do site ao vivo aqui](https://your-live-site-url.com)
+- URL da solução: [Adicione a URL da solução aqui](https://github.com/Katsuhiro22/qr-code-component)
+- URL do site ao vivo: [Adicione a URL do site ao vivo aqui](https://katsuhiro22.github.io/qr-code-component/)
 
 ## Meu processo
 
